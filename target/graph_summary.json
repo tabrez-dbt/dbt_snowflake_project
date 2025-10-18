@@ -1,0 +1,1 @@
+{"_invocation_id": "773b9d5d-9478-4a49-a464-eda0bcee6af5", "linked": {"0": {"name": "model.dbt_project.stg_customers", "type": "model"}, "1": {"name": "model.dbt_project.stg_orders", "type": "model"}}}
