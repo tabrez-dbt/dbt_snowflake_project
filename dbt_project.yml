@@ -4,4 +4,9 @@ config-version: 2
 
 profile: 'dbt_project'
 
+# This is a comment explaining the block below
+query-comment:
+  comment: '{{ dbt_version }} | {{ project_name }} | {{ node.unique_id }}'
+  append: true
+
 model-paths: ["models"]
